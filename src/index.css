@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme {
+  --color-lab-bg: #09090B;
+  --color-lab-sidebar: #101012;
+  --color-lab-surface: #151518;
+  --color-lab-surface-hover: #1B1B20;
+  --color-lab-border: #29292E;
+  --color-lab-accent: #D7F85B;
+  --color-lab-text: #F4F4F5;
+  --color-lab-muted: #A1A1AA;
+  --color-lab-success: #34D399;
+  --color-lab-warning: #FBBF24;
+  --color-lab-error: #EF4444;
+
+  --font-display: "Plus Jakarta Sans", "Inter", system-ui, -apple-system, sans-serif;
+  --font-sans: "Inter", "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    background-color: #09090B;
+    color: #F4F4F5;
+    font-family: var(--font-sans);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #D7F85B;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Precision hairline dark scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #09090B;
+}
+::-webkit-scrollbar-thumb {
+  background: #29292E;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3F3F46;
+}

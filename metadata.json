@@ -1,0 +1,6 @@
+{
+  "name": "FrameLens Training Lab",
+  "description": "Short-Form Video Intelligence Research Platform for dataset curation, frame-accurate annotation, rea-video baseline benchmarking, CutNet ML training, evaluation, and model registry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
